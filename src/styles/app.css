@@ -1,0 +1,17 @@
+body {
+  font-family:
+    Gordita, Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+}
+
+a {
+  margin-right: 1rem;
+}
+
+#loader {
+  background-color: #f0f0f0;
+  min-height: 30rem;
+  max-width: 36rem;
+  border-radius: 1rem;
+  padding: 1rem;
+}
