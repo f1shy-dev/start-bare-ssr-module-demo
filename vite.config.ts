@@ -13,7 +13,9 @@ export default defineConfig({
     tsConfigPaths({
       projects: ["./tsconfig.json"],
     }),
-    tanstackStart(),
+    tanstackStart({
+      target: "cloudflare-module",
+    }),
 
     // quick hack to make the bundle analyzer work with tanstack start multi-environment build
     analyzer({

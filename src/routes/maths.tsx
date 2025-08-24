@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Chat } from "~/components/Chat";
-import Counter from "~/components/Counter";
 
 export const Route = createFileRoute("/maths")({
   component: RouteComponent,
